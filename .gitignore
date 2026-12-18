@@ -1,0 +1,27 @@
+# Backend (Maven)
+target/
+
+# Frontend (Node)
+node_modules/
+dist/
+
+# Variables de entorno y claves
+.env
+.env.*
+!.env.example
+
+# Editores
+.idea/
+*.iml
+.vscode/
+
+# Configuración local de Claude Code
+.claude/settings.local.json
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
