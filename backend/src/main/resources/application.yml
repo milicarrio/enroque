@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: enroque
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/enroque}
+    username: ${DB_USER:enroque}
+    password: ${DB_PASSWORD:enroque}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
