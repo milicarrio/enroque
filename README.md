@@ -48,3 +48,11 @@ No necesitan Docker:
 cd backend
 mvn test
 ```
+
+## Uso de IA
+
+Este proyecto lo desarrollo con Claude Code, un asistente de programación con IA, y lo uso también para aprender.
+
+- **Yo** elegí el problema, que viví como estudiante, y tomo las decisiones: las reglas de negocio, las prioridades, el alcance y la arquitectura.
+- **La IA** propone alternativas, escribe la mayor parte del código y de los tests, y me explica cada parte.
+- **Nada se sube sin mi revisión:** trabajo en cambios chicos, que leo y apruebo uno por uno.
